@@ -4,9 +4,11 @@
   "author": "Ionic Framework",
   "homepage": "https://ionicframework.com/",
   "scripts": {
+    "guard": "node scripts/git-guard.mjs",
+    "guard:install": "node scripts/git-guard.mjs install",
     "ng": "ng",
-    "start": "node init && ng serve",
-    "build": "node init && ng build",
+    "start": "ng serve",
+    "build": "ng build",
     "test": "ng test",
     "lint": "ng lint",
     "e2e": "ng e2e"
