@@ -28,4 +28,8 @@ npm-debug.log*
 /platforms
 /plugins
 /www
-config.bat
+
+# env files
+.env
+.env.*
+!.env.example
